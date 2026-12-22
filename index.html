@@ -18,6 +18,14 @@ section{padding:92px 0;border-bottom:1px solid var(--line)}.head{display:flex;ju
 .contact{display:flex;justify-content:space-between;align-items:center;gap:25px;background:#111;border:1px solid var(--line);padding:32px}.contact p{color:var(--muted)}footer{padding:28px 0;color:#817a74;font-size:11px;letter-spacing:.08em}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 @media(max-width:720px){.nav{height:68px}.brand{font-size:10px}.brand-mark{width:30px;height:30px}nav{gap:12px;font-size:8px}.hero{min-height:590px}.hero-inner{padding:80px 0}.head{display:block}.head p{margin-top:15px}.grid,.about{grid-template-columns:1fr}.symbol{min-height:250px}.symbol span{font-size:130px}section{padding:70px 0}.contact{display:block}.contact .btn{margin-top:10px}}
 @media(max-width:420px){.wrap{width:calc(100% - 30px)}nav{gap:9px}.brand{letter-spacing:.08em}.hero h1{font-size:54px}}
+
+/* Real release artwork and band emblem */
+.art{padding:0;background:#090909}
+.art:before,.art:after{display:none}
+.art img{display:block;width:100%;height:100%;object-fit:cover}
+.symbol{isolation:isolate}
+.symbol:before,.symbol:after{z-index:0}
+.symbol img{position:relative;z-index:1;display:block;width:min(76%,300px);height:auto;max-height:290px;object-fit:contain;filter:drop-shadow(0 8px 24px #000)}
 </style>
 </head>
 <body>
@@ -25,10 +33,10 @@ section{padding:92px 0;border-bottom:1px solid var(--line)}.head{display:flex;ju
 <main id="top">
 <section class="hero"><div class="wrap hero-inner"><div class="eyebrow">Independent music · No apologies</div><h1>Welcome to<br><span>the chaos.</span></h1><p>Heavy energy. Hard truths. Music that refuses to stay quiet. This is Before The Fallout.</p><div class="actions"><a class="btn" href="#music">Explore the music</a><a class="btn alt" href="#about">Enter our world</a></div></div></section>
 <section id="music"><div class="wrap"><div class="head"><div><div class="tag">Turn it up</div><h2>The music</h2></div><p>Releases from Before The Fallout. Official streaming destinations will be added once the correct artist profile links are confirmed.</p></div><div class="grid">
-<article class="release"><div class="art for-granted"><div class="art-copy"><strong>For<br>Granted</strong><small>Before The Fallout</small></div></div><div class="release-info"><h3>For Granted</h3><p>Single · Before The Fallout</p><span class="tag">Listen link coming soon</span></div></article>
-<article class="release"><div class="art chaos"><div class="art-copy"><strong>Welcome<br>To Chaos</strong><small>Before The Fallout</small></div></div><div class="release-info"><h3>Welcome To Chaos</h3><p>Single · Before The Fallout</p><span class="tag">Listen link coming soon</span></div></article>
+<article class="release"><div class="art for-granted"><img src="Before_The_Fallout_For_Granted_Cover.jpg" alt="For Granted single cover artwork"></div><div class="release-info"><h3>For Granted</h3><p>Single · Before The Fallout</p><span class="tag">Listen link coming soon</span></div></article>
+<article class="release"><div class="art chaos"><img src="Before_The_Fallout_Welcome_To_Chaos_Cover.jpg" alt="Welcome To Chaos single cover artwork"></div><div class="release-info"><h3>Welcome To Chaos</h3><p>Single · Before The Fallout</p><span class="tag">Listen link coming soon</span></div></article>
 </div><p class="muted">More releases and listening links will be added as the catalog is confirmed.</p></div></section>
-<section id="about"><div class="wrap about"><div class="symbol" aria-label="Before The Fallout BTF monogram"><span>BTF</span></div><div><div class="tag">Who we are</div><h2>Made for<br>the noise.</h2><p>Before The Fallout is an independent music project built around raw emotion, aggressive sounds, and words that hit hard.</p><p>From crushing intensity to moments of dark reflection, every release is another piece of the story. No pretending. Just the music.</p><a class="btn alt" href="#follow">Stay connected</a></div></div></section>
+<section id="about"><div class="wrap about"><div class="symbol" aria-label="Before The Fallout band emblem"><img src="53aefb1d-187e-4d00-a219-0992fcdb9e31.png" alt="Before The Fallout emblem"></div><div><div class="tag">Who we are</div><h2>Made for<br>the noise.</h2><p>Before The Fallout is an independent music project built around raw emotion, aggressive sounds, and words that hit hard.</p><p>From crushing intensity to moments of dark reflection, every release is another piece of the story. No pretending. Just the music.</p><a class="btn alt" href="#follow">Stay connected</a></div></div></section>
 <section id="follow"><div class="wrap"><div class="tag">Stay in the loop</div><h2>Follow the fallout.</h2><p class="muted">Follow Before The Fallout for new music, release announcements, videos, and behind-the-scenes updates.</p><div class="socials"><a href="#contact">YouTube · coming soon</a><a href="#contact">Spotify · coming soon</a><a href="#contact">Apple Music · coming soon</a><a href="#contact">Instagram · coming soon</a><a href="#contact">TikTok · coming soon</a></div></div></section>
 <section id="contact"><div class="wrap contact"><div><div class="tag">Business & collaborations</div><h2>Get in touch.</h2><p>For booking, collaborations, press, or general inquiries, contact the band.</p></div><a class="btn" href="mailto:beforethefallout0@gmail.com">Contact the band</a></div></section>
 </main>
